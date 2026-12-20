@@ -18,6 +18,6 @@
     "check": "npm test && npm run lint:security && npm run lint:a11y && npm run validate:copilot"
   },
   "dependencies": {
-    "@playwright/mcp": "^0.0.86"
+    "@playwright/mcp": "^0.0.87"
   }
 }
